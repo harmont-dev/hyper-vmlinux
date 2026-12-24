@@ -12,7 +12,7 @@
 (defn- notes
   [sha]
   (p/render
-   "VMLinux images used within [Hyper](https://github.com/harmont-dev/hyper) built off of `{{sha}}`."
+   "VMLinux images used within [Hyper](https://github.com/hypervm-sh/hyper) built off of `{{sha}}`."
    {:sha sha}))
 
 (defn- asset-name [{:keys [name]}] (str "vmlinux-" name))
